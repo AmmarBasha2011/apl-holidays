@@ -1,0 +1,20 @@
+{
+  "name": "holidays",
+  "package": "holidays",
+  "version": "1.0.0",
+  "title": "مكتبة holidays — الإجازات الرسمية للغة APL",
+  "description": "الإجازات الرسمية. كلمات عربية للغة APL تلف حزمة holidays.",
+  "entry": "holidays_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "holidays"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "holidays"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-holidays"
+}
