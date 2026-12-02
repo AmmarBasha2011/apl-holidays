@@ -24,7 +24,7 @@ pip install holidays
 
 ## الكلمات اللي بتضيفها
 
-**3086 عنصراً عربياً** (الدوال: 1176، الثوابت: 1910).
+**3084 عنصراً عربياً** (الدوال: 1176، الثوابت: 1908).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1228,7 +1228,6 @@ pip install holidays
 | `اجازات_SUN` | `holidays.SUN` | ثابت |
 | `اجازات_THU` | `holidays.THU` | ثابت |
 | `اجازات_TUE` | `holidays.TUE` | ثابت |
-| `اجازات_TYPE_تشيكينج` | `holidays.TYPE_CHECKING` | ثابت |
 | `اجازات_VLACH` | `holidays.VLACH` | ثابت |
 | `اجازات_WED` | `holidays.WED` | ثابت |
 | `اجازات_ارمينيان` | `holidays.ARMENIAN` | ثابت |
@@ -1336,7 +1335,6 @@ pip install holidays
 | `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_FEB` | `holidays.financial.national_stock_exchange_of_india.FEB` | ثابت |
 | `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_JAN` | `holidays.financial.national_stock_exchange_of_india.JAN` | ثابت |
 | `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_JUL` | `holidays.financial.national_stock_exchange_of_india.JUL` | ثابت |
-| `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_JUN` | `holidays.financial.national_stock_exchange_of_india.JUN` | ثابت |
 | `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_MAR` | `holidays.financial.national_stock_exchange_of_india.MAR` | ثابت |
 | `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_MAY` | `holidays.financial.national_stock_exchange_of_india.MAY` | ثابت |
 | `اجازات_فينانسيال_ناتيونال_ستوك_يكستشانج_من_ينديا_NOV` | `holidays.financial.national_stock_exchange_of_india.NOV` | ثابت |
